@@ -1,0 +1,13 @@
+# Runtime state (projects created in the UI) — never committed.
+# The demo project ships under seed/ instead and is baked into the
+# Docker image's data directory at build time.
+data/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+
+# Test and scratch outputs
+tests/output/
+*.tmp
+.DS_Store
