@@ -1,0 +1,567 @@
+{
+ "slug": "asan-sarf-vol3",
+ "stats": {
+  "roman_lines": 2529,
+  "roman_chars": 178473,
+  "brf_lines": 5900,
+  "brf_bytes": 180270,
+  "book_pages": 103,
+  "index_entries": 18,
+  "flagged_readings": 6,
+  "single_token_overflows": []
+ },
+ "normalization_log": {
+  "counts": {
+   "ornament_preserved_for_codec": 7
+  },
+  "examples": {
+   "ornament_preserved_for_codec": [
+    "ornament kept in roman text; codec emits asterisk cells",
+    "ornament kept in roman text; codec emits asterisk cells",
+    "ornament kept in roman text; codec emits asterisk cells",
+    "ornament kept in roman text; codec emits asterisk cells",
+    "ornament kept in roman text; codec emits asterisk cells",
+    "ornament kept in roman text; codec emits asterisk cells",
+    "ornament kept in roman text; codec emits asterisk cells"
+   ]
+  }
+ },
+ "audits": {
+  "audits": [
+   {
+    "id": 1,
+    "name": "Line-Width Audit",
+    "passed": true,
+    "details": {
+     "lines_over_limit": 0,
+     "max_line_length_observed": 40,
+     "max_cells": 40,
+     "single_token_overflows": 0,
+     "over_limit_examples": []
+    }
+   },
+   {
+    "id": 2,
+    "name": "Index Accuracy Audit",
+    "passed": true,
+    "details": {
+     "verified": "18/18",
+     "entries": [
+      {
+       "sabak": 1,
+       "heading": "asatiza se guzarish",
+       "book_page": 2,
+       "found": true,
+       "matched_line": "asatiza se guzarish"
+      },
+      {
+       "sabak": 2,
+       "heading": "abwaab ka bayaan",
+       "book_page": 7,
+       "found": true,
+       "matched_line": "abwaab ka bayaan"
+      },
+      {
+       "sabak": 3,
+       "heading": "haft aqsaam ka bayaan",
+       "book_page": 11,
+       "found": true,
+       "matched_line": "haft aqsaam ka bayaan"
+      },
+      {
+       "sabak": 4,
+       "heading": "tasreefaat (gardaanein)",
+       "book_page": 13,
+       "found": true,
+       "matched_line": "tasreefaat (gardaanein)"
+      },
+      {
+       "sabak": 5,
+       "heading": "mahmooz ka bayaan",
+       "book_page": 13,
+       "found": true,
+       "matched_line": "mahmooz ka bayaan"
+      },
+      {
+       "sabak": 6,
+       "heading": "mu'tal ka bayaan",
+       "book_page": 17,
+       "found": true,
+       "matched_line": "mu'tal ka bayaan"
+      },
+      {
+       "sabak": 7,
+       "heading": "misaal-e waawi ka bayaan",
+       "book_page": 18,
+       "found": true,
+       "matched_line": "misaal-e waawi ka bayaan"
+      },
+      {
+       "sabak": 8,
+       "heading": "misaal-e yaai ka bayaan",
+       "book_page": 33,
+       "found": true,
+       "matched_line": "misaal-e yaai ka bayaan"
+      },
+      {
+       "sabak": 9,
+       "heading": "ajwaf ka bayaan",
+       "book_page": 35,
+       "found": true,
+       "matched_line": "ajwaf ka bayaan"
+      },
+      {
+       "sabak": 10,
+       "heading": "ajwaf-e waawi ka bayaan",
+       "book_page": 37,
+       "found": true,
+       "matched_line": "ajwaf-e waawi ka bayaan"
+      },
+      {
+       "sabak": 11,
+       "heading": "ajwaf-e yaai ka bayaan",
+       "book_page": 55,
+       "found": true,
+       "matched_line": "ajwaf-e yaai ka bayaan"
+      },
+      {
+       "sabak": 12,
+       "heading": "naaqis ka bayaan",
+       "book_page": 64,
+       "found": true,
+       "matched_line": "naaqis ka bayaan"
+      },
+      {
+       "sabak": 13,
+       "heading": "naaqis waawi ka bayaan",
+       "book_page": 65,
+       "found": true,
+       "matched_line": "naaqis waawi ka bayaan"
+      },
+      {
+       "sabak": 14,
+       "heading": "naaqis-e yaai ka bayaan",
+       "book_page": 79,
+       "found": true,
+       "matched_line": "naaqis-e yaai ka bayaan"
+      },
+      {
+       "sabak": 15,
+       "heading": "lafeef ka bayaan",
+       "book_page": 90,
+       "found": true,
+       "matched_line": "lafeef ka bayaan"
+      },
+      {
+       "sabak": 16,
+       "heading": "muzaa'af ka bayaan",
+       "book_page": 92,
+       "found": true,
+       "matched_line": "muzaa'af ka bayaan"
+      },
+      {
+       "sabak": 17,
+       "heading": "murakkabaat ka bayaan",
+       "book_page": 98,
+       "found": true,
+       "matched_line": "murakkabaat ka bayaan"
+      },
+      {
+       "sabak": 18,
+       "heading": "khaasiyat ka bayaan",
+       "book_page": 103,
+       "found": true,
+       "matched_line": "khaasiyat ka bayaan (1)"
+      }
+     ]
+    }
+   },
+   {
+    "id": 3,
+    "name": "Back-Translation Audit",
+    "passed": true,
+    "details": {
+     "chunks_checked": 5,
+     "known_convention_annotations": 2,
+     "chunks": [
+      {
+       "book_page": 2,
+       "engine": "liblouis",
+       "passed": true,
+       "source_tokens": 299,
+       "back_tokens": 299,
+       "diffs": [],
+       "diff_count": 0,
+       "known_conventions": []
+      },
+      {
+       "book_page": 27,
+       "engine": "liblouis",
+       "passed": true,
+       "source_tokens": 197,
+       "back_tokens": 197,
+       "diffs": [],
+       "diff_count": 0,
+       "known_conventions": []
+      },
+      {
+       "book_page": 53,
+       "engine": "liblouis",
+       "passed": true,
+       "source_tokens": 283,
+       "back_tokens": 283,
+       "diffs": [],
+       "diff_count": 0,
+       "known_conventions": [
+        {
+         "source": "()",
+         "back": "((",
+         "kind": "replace",
+         "annotation": "KNOWN_BRAILLE_CONVENTION: empty parentheses share one dots-2356 cell in grade-1 braille"
+        },
+        {
+         "source": "()",
+         "back": "((",
+         "kind": "replace",
+         "annotation": "KNOWN_BRAILLE_CONVENTION: empty parentheses share one dots-2356 cell in grade-1 braille"
+        }
+       ]
+      },
+      {
+       "book_page": 79,
+       "engine": "liblouis",
+       "passed": true,
+       "source_tokens": 345,
+       "back_tokens": 345,
+       "diffs": [],
+       "diff_count": 0,
+       "known_conventions": []
+      },
+      {
+       "book_page": 104,
+       "engine": "liblouis",
+       "passed": true,
+       "source_tokens": 329,
+       "back_tokens": 329,
+       "diffs": [],
+       "diff_count": 0,
+       "known_conventions": []
+      }
+     ]
+    }
+   },
+   {
+    "id": 4,
+    "name": "Encoder Self-Check & Reproducibility Audit",
+    "passed": true,
+    "details": {
+     "self_check": {
+      "probes": [
+       {
+        "input": "a",
+        "expected": "A",
+        "got": "A",
+        "ok": true
+       },
+       {
+        "input": "b",
+        "expected": "B",
+        "got": "B",
+        "ok": true
+       },
+       {
+        "input": "c",
+        "expected": "C",
+        "got": "C",
+        "ok": true
+       },
+       {
+        "input": "k",
+        "expected": "K",
+        "got": "K",
+        "ok": true
+       },
+       {
+        "input": "u",
+        "expected": "U",
+        "got": "U",
+        "ok": true
+       },
+       {
+        "input": "z",
+        "expected": "Z",
+        "got": "Z",
+        "ok": true
+       },
+       {
+        "input": "1",
+        "expected": "#A",
+        "got": "#A",
+        "ok": true
+       },
+       {
+        "input": "0",
+        "expected": "#J",
+        "got": "#J",
+        "ok": true
+       },
+       {
+        "input": "15",
+        "expected": "#AE",
+        "got": "#AE",
+        "ok": true
+       },
+       {
+        "input": "1430",
+        "expected": "#ADCJ",
+        "got": "#ADCJ",
+        "ok": true
+       },
+       {
+        "input": ".",
+        "expected": "4",
+        "got": "4",
+        "ok": true
+       },
+       {
+        "input": ",",
+        "expected": "1",
+        "got": "1",
+        "ok": true
+       },
+       {
+        "input": "?",
+        "expected": "8",
+        "got": "8",
+        "ok": true
+       },
+       {
+        "input": "-",
+        "expected": "-",
+        "got": "-",
+        "ok": true
+       },
+       {
+        "input": "(",
+        "expected": "7",
+        "got": "7",
+        "ok": true
+       },
+       {
+        "input": ")",
+        "expected": "7",
+        "got": "7",
+        "ok": true
+       },
+       {
+        "input": "asan sarf 2 hissa som",
+        "expected": "ASAN SARF #B HISSA SOM",
+        "got": "ASAN SARF #B HISSA SOM",
+        "ok": true
+       }
+      ],
+      "all_probes_ok": true,
+      "liblouis": {
+       "available": true,
+       "forward_agree": true,
+       "backward_agree": true,
+       "details": [
+        {
+         "phrase": "asan sarf 2 hissa som",
+         "codec": "ASAN SARF #B HISSA SOM",
+         "liblouis_forward": "ASAN SARF #B HISSA SOM",
+         "forward_agree": true,
+         "back_translated": "asan sarf 2 hissa som",
+         "backward_agree": true
+        },
+        {
+         "phrase": "sabak 4 tasreefaat (gardaanein) page 13",
+         "codec": "SABAK #D TASREEFAAT 7GARDAANEIN7 PAGE #AC",
+         "liblouis_forward": "SABAK #D TASREEFAAT 7GARDAANEIN7 PAGE #AC",
+         "forward_agree": true,
+         "back_translated": "sabak 4 tasreefaat (gardaanein) page 13",
+         "backward_agree": true
+        },
+        {
+         "phrase": "jumla huqooq ba-haq-e nashir mahfooz hain",
+         "codec": "JUMLA HUQOOQ BA-HAQ-E NASHIR MAHFOOZ HAIN",
+         "liblouis_forward": "(known deviation: letter sign inserted before lone letters; codec authoritative)",
+         "forward_agree": null,
+         "back_translated": "jumla huqooq ba-haq-e nashir mahfooz hain",
+         "backward_agree": true
+        }
+       ]
+      },
+      "passed": true
+     },
+     "sample_reproduction": {
+      "attempted": true,
+      "byte_for_byte": true,
+      "rebuilt_bytes": 3181,
+      "expected_bytes": 3181
+     }
+    }
+   },
+   {
+    "id": 5,
+    "name": "Coverage Audit",
+    "passed": true,
+    "details": {
+     "book_pages_present": 103,
+     "range": [
+      2,
+      104
+     ],
+     "missing_pages": [],
+     "empty_pages": [],
+     "per_page_line_counts": {
+      "2": 28,
+      "3": 22,
+      "4": 24,
+      "5": 24,
+      "6": 24,
+      "7": 23,
+      "8": 24,
+      "9": 24,
+      "10": 24,
+      "11": 23,
+      "12": 25,
+      "13": 23,
+      "14": 24,
+      "15": 23,
+      "16": 21,
+      "17": 22,
+      "18": 24,
+      "19": 23,
+      "20": 24,
+      "21": 24,
+      "22": 23,
+      "23": 23,
+      "24": 22,
+      "25": 22,
+      "26": 22,
+      "27": 22,
+      "28": 22,
+      "29": 23,
+      "30": 22,
+      "31": 22,
+      "32": 21,
+      "33": 21,
+      "34": 21,
+      "35": 21,
+      "36": 24,
+      "37": 23,
+      "38": 23,
+      "39": 23,
+      "40": 24,
+      "41": 24,
+      "42": 24,
+      "43": 23,
+      "44": 23,
+      "45": 22,
+      "46": 22,
+      "47": 21,
+      "48": 23,
+      "49": 22,
+      "50": 21,
+      "51": 21,
+      "52": 23,
+      "53": 23,
+      "54": 23,
+      "55": 22,
+      "56": 23,
+      "57": 23,
+      "58": 22,
+      "59": 21,
+      "60": 24,
+      "61": 25,
+      "62": 22,
+      "63": 21,
+      "64": 24,
+      "65": 25,
+      "66": 24,
+      "67": 24,
+      "68": 24,
+      "69": 24,
+      "70": 24,
+      "71": 24,
+      "72": 24,
+      "73": 24,
+      "74": 23,
+      "75": 21,
+      "76": 22,
+      "77": 22,
+      "78": 23,
+      "79": 23,
+      "80": 24,
+      "81": 24,
+      "82": 24,
+      "83": 24,
+      "84": 24,
+      "85": 22,
+      "86": 23,
+      "87": 21,
+      "88": 22,
+      "89": 20,
+      "90": 26,
+      "91": 26,
+      "92": 25,
+      "93": 26,
+      "94": 24,
+      "95": 24,
+      "96": 24,
+      "97": 27,
+      "98": 27,
+      "99": 22,
+      "100": 23,
+      "101": 23,
+      "102": 21,
+      "103": 26,
+      "104": 26
+     }
+    }
+   },
+   {
+    "id": 6,
+    "name": "Independent Final Re-Open Check",
+    "passed": true,
+    "details": {
+     "file": "/home/hatch/workspace/brailleforge/data/asan-sarf-vol3/export/asan-sarf-vol3-FULL.brf",
+     "size_bytes": 180270,
+     "total_lines": 5900,
+     "max_line_length": 40,
+     "pure_ascii": true,
+     "decode_engine": "liblouis",
+     "fehrist_is_first": true,
+     "sabak_lines_seen": true,
+     "first_lines_decoded": [
+      "fehrist",
+      "sabak 1 asatiza se guzarish page 2",
+      "sabak 2 abwaab ka bayaan page 7",
+      "sabak 3 haft aqsaam ka bayaan page 11",
+      "sabak 4 tasreefaat (gardaanein) page",
+      "13",
+      "sabak 5 mahmooz ka bayaan page 13",
+      "sabak 6 mu'tal ka bayaan page 17",
+      "sabak 7 misaal-e waawi ka bayaan page",
+      "18",
+      "sabak 8 misaal-e yaai ka bayaan page",
+      "33",
+      "sabak 9 ajwaf ka bayaan page 35",
+      "sabak 10 ajwaf-e waawi ka bayaan page",
+      "37"
+     ]
+    }
+   }
+  ],
+  "passed_all": true,
+  "passed_count": 6
+ },
+ "passed_all": true,
+ "files": {
+  "brf": "/home/hatch/workspace/brailleforge/data/asan-sarf-vol3/export/asan-sarf-vol3-FULL.brf",
+  "roman": "/home/hatch/workspace/brailleforge/data/asan-sarf-vol3/export/asan-sarf-vol3-roman.txt",
+  "flagged_csv": "/home/hatch/workspace/brailleforge/data/asan-sarf-vol3/export/asan-sarf-vol3-flagged-readings.csv",
+  "report": "/home/hatch/workspace/brailleforge/data/asan-sarf-vol3/export/asan-sarf-vol3-Conversion-Report.html"
+ }
+}
